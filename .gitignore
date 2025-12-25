@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Samrat Motorcycle Workshop</title>
+  <meta name="description" content="Samrat Motorcycle Workshop — professional motorcycle repair, servicing, customization and roadside assistance." />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Samrat Motorcycle Workshop" class="logo" />
+        <div>
+          <h1 class="site-title">Samrat Motorcycle Workshop</h1>
+          <p class="tagline">Reliable repair, fast service, expert mechanics</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn call" href="tel:+1234567890">Call: +1 234 567 890</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Get back on the road with confidence</h2>
+          <p>Comprehensive motorcycle servicing, repairs, customization and 24/7 towing in your area.</p>
+          <a class="btn primary" href="#contact">Book a Service</a>
+          <a class="btn outline" href="#pricing">View Prices</a>
+        </div>
+        <div class="hero-image">
+          <img src="assets/hero.jpg" alt="Motorcycle repair" />
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container section">
+      <h3>Services</h3>
+      <div class="grid services-grid">
+        <div class="card">
+          <h4>General Service</h4>
+          <p>Oil change, tune-up, safety checks and full diagnostics.</p>
+        </div>
+        <div class="card">
+          <h4>Engine Repair</h4>
+          <p>Valve adjustments, carburetor & fuel injection tuning, rebuilds.</p>
+        </div>
+        <div class="card">
+          <h4>Electrical & Battery</h4>
+          <p>Wiring, stator/alternator checks, battery replacement, lighting fixes.</p>
+        </div>
+        <div class="card">
+          <h4>Customization</h4>
+          <p>Exhaust, fairing, suspension upgrades, paint and accessories fitment.</p>
+        </div>
+        <div class="card">
+          <h4>Tire & Brake</h4>
+          <p>Tire fitting, balancing, brake pad & disc replacement, bleeding.</p>
+        </div>
+        <div class="card">
+          <h4>Roadside Assistance</h4>
+          <p>Towing, on-site fixes, and emergency recovery (24/7 optional).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="container section">
+      <h3>Pricing (starting)</h3>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h4>Basic Service</h4>
+          <p class="price">₹799</p>
+          <p>Oil change, inspection, basic tune.</p>
+        </div>
+        <div class="price-card">
+          <h4>Full Service</h4>
+          <p class="price">₹1499</p>
+          <p>Full inspection, adjustments, fluids and safety check.</p>
+        </div>
+        <div class="price-card">
+          <h4>Engine Diagnostic</h4>
+          <p class="price">₹999</p>
+          <p>Computer diagnostics and troubleshooting.</p>
+        </div>
+      </div>
+      <p class="small">Prices vary by bike model and parts required. Request a quote for exact pricing.</p>
+    </section>
+
+    <section id="gallery" class="container section">
+      <h3>Gallery</h3>
+      <div class="gallery-grid">
+        <img src="assets/gallery1.jpg" alt="Service bay" />
+        <img src="assets/gallery2.jpg" alt="Motorcycle tuning" />
+        <img src="assets/gallery3.jpg" alt="Custom paint" />
+        <img src="assets/gallery4.jpg" alt="Tire change" />
+      </div>
+    </section>
+
+    <section id="about" class="container section about">
+      <h3>About Samrat Workshop</h3>
+      <div class="about-inner">
+        <div>
+          <p>Samrat Motorcycle Workshop has served riders for over 8 years. Our certified mechanics bring experience across classic and modern motorcycles. We focus on transparent pricing, durable repairs, and fast turnarounds.</p>
+          <ul class="bullets">
+            <li>Experienced, certified mechanics</li>
+            <li>Genuine parts and warranty on labor</li>
+            <li>Pickup & dropoff available</li>
+          </ul>
+        </div>
+        <div class="hours">
+          <h4>Opening Hours</h4>
+          <p>Mon–Sat: 9:00 AM – 7:00 PM</p>
+          <p>Sun: Closed (Emergency service available)</p>
+          <h4>Address</h4>
+          <p>123 Workshop Lane, YourCity</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="container section">
+      <h3>Customer Reviews</h3>
+      <div class="reviews-grid">
+        <blockquote class="review">
+          "Fast, honest and fixed my carburetor the same day." — R.P.
+        </blockquote>
+        <blockquote class="review">
+          "Great customization work and clear pricing." — M.S.
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact-section">
+      <h3>Contact & Book a Service</h3>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h4>Book Online</h4>
+          <form id="bookingForm" action="https://formspree.io/f/your-form-id" method="POST">
+            <label>
+              Full name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="_replyto" required />
+            </label>
+            <label>
+              Service required
+              <select name="service">
+                <option>Basic Service</option>
+                <option>Full Service</option>
+                <option>Engine Repair</option>
+                <option>Customization</option>
+                <option>Roadside Assistance</option>
+              </select>
+            </label>
+            <label>
+              Preferred date & notes
+              <textarea name="notes" rows="3"></textarea>
+            </label>
+            <input type="hidden" name="_subject" value="New booking from website" />
+            <button class="btn primary" type="submit">Send Booking</button>
+          </form>
+          <p class="small">Or call us directly: <a href="tel:+1234567890">+1 234 567 890</a></p>
+        </div>
+
+        <div class="map-card">
+          <h4>Find us</h4>
+          <div class="map-wrap">
+            <!-- Replace src with your Google Maps embed or static map -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019...replace_with_valid_embed"
+              width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <h4>Follow</h4>
+          <p><a href="#" rel="noopener">Facebook</a> • <a href="#" rel="noopener">Instagram</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Samrat Motorcycle Workshop</div>
+      <div>Designed & maintained by Samrat Workshop</div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
